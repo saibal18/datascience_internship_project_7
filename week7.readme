@@ -1,0 +1,47 @@
+Student Academic Performance Prediction & Insights Dashboard
+
+Dataset Information
+- Dataset: Student Performance Dataset
+- Source: UCI Machine Learning Repository
+- Features include:
+  - Study time
+  - Absences
+  - First period grade (G1)
+  - Second period grade (G2)
+  - Final grade (G3)
+  - Demographic and lifestyle factors
+
+Data Cleaning
+- Removed missing values
+- Checked data types
+- Selected relevant numeric features
+- Created a new column `GradeCategory` (Pass/Fail)
+
+Visualizations Included:
+- Correlation heatmap
+- Scatter plot: Study Time vs Final Grade
+- Scatter plot: G1 vs G3
+- Bar charts for performance comparison
+
+Model Used:
+- Linear Regression (for predicting G3)
+- Logistic Regression (for Pass/Fail classification)
+
+ Model Performance:
+- Regression R² Score: (Add your output here)
+- Classification Accuracy: (Add your output here)
+
+Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- Scikit-learn
+- Jupyter Notebook
+
+How to Run the Project
+
+1. Clone this repository
+2. Install required libraries:
